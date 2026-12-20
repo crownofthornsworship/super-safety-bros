@@ -1976,7 +1976,7 @@
   document.getElementById("difficulty-easy").onclick = () => setDifficulty("easy");
   document.getElementById("difficulty-normal").onclick = () => setDifficulty("normal");
   document.getElementById("learn").onclick = () => startGame(true);
-  document.getElementById("start").onclick = () => { if (experience.tutorial === "pending") startGame(true); else startGame(false); };
+  document.getElementById("start").onclick = () => startGame(false);
   document.getElementById("tutorial-next").onclick = () => { if (tutorial.step < tutorialSteps.length - 1) { tutorial.step++; renderTutorial(); } else finishTutorial("complete"); };
   document.getElementById("tutorial-skip").onclick = () => finishTutorial("skipped");
   document.getElementById("again").onclick = resultButton;
